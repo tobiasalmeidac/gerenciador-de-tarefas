@@ -1,0 +1,2 @@
+1;limpar quarto;normal
+2;lavar cueca;urgente
